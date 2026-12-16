@@ -192,7 +192,7 @@
   <rect x="777" y="54" width="27" height="21" rx="3" fill="#244248" class="active" style="animation-delay:1.375s"/>
   <rect x="777" y="77" width="27" height="21" rx="3" fill="#244248" class="active" style="animation-delay:1.375s"/>
   <rect x="777" y="100" width="27" height="21" rx="3" fill="#16181A"/>
-  <rect x="777" y="123" width="27" height="21" rx="3" fill="#16181A"/>
+  <rect x="777" y="123" width="27" height="21" rx="3" fill="#244248" class="active" style="animation-delay:1.375s"/>
   <rect x="656" y="230" width="13" height="13" rx="2" fill="#16181A"/>
   <rect x="673" y="230" width="13" height="13" rx="2" fill="#244248"/>
   <rect x="690" y="230" width="13" height="13" rx="2" fill="#386973"/>
